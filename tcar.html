@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>TCar Concessionária</title>
+  <link rel="stylesheet" href="tcar.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>TCar - Sistema</h1>
+
+  <div id="login">
+    <h2>Login</h2>
+    <input type="text" id="user" placeholder="Usuário">
+    <input type="password" id="pass" placeholder="Senha">
+    <button onclick="login()">Entrar</button>
+  </div>
+
+  <div id="sistema" class="hidden">
+
+    <h2>Cadastrar Carro</h2>
+    <input type="text" id="modelo" placeholder="Modelo">
+    <input type="text" id="marca" placeholder="Marca">
+    <input type="text" id="acessorios" placeholder="Acessórios">
+    <button onclick="addCarro()">Adicionar</button>
+
+    <h2>Lista de Carros</h2>
+    <ul id="listaCarros"></ul>
+
+  </div>
+
+</div>
+
+<script src="tcar.js"></script>
+</body>
+</html>
